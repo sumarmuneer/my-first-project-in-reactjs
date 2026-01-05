@@ -7,7 +7,7 @@ function Header({object, Description, children})
 
   return (
     <div>
-        <h1>Header Section 12 | {object.name} | Description: {Description.Desc}</h1>
+        <h1>Header Section 312 | {object.name} | Description: {Description.Desc}</h1>
         {children}
     </div>
   )
